@@ -1,0 +1,7 @@
+Embedded fonts are licensed under the SIL Open Font License, Version 1.1:
+
+- Fraunces, by The Fraunces Project Authors
+- Newsreader, by Production Type
+- Instrument Sans, by Rodgers, Krenik, and the Instrument Sans Project Authors
+
+See https://scripts.sil.org/OFL
